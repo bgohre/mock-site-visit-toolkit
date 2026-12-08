@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Companion page for the ACGME 2027 poster From Reactive to Ready: the abstract, two institutional models for year-round site visit readiness, de-identified templates, a one-page worksheet, and references.">
+<title>From Reactive to Ready | Poster Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+/* Shares the Practice Makes Prepared toolkit palette: navy band, green rule, white panels. */
+:root{
+  --navy:#0B2A4A; --blue:#2E6DB4; --green:#4E9A2E; --sky:#A9CBE8;
+  --bg:#F5F8FB; --surface:#FFFFFF; --pale:#E8F0F8; --paleg:#EDF5E8; --line:#C9D6E3; --fg:#14233A; --fg2:#5A6B7D;
+  --band:#0B2A4A; --band-fg:#F5F8FB; --accent:#2E6DB4; --focus:#2E6DB4;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif; --body:"Source Sans 3","Segoe UI",Calibri,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0F1A28; --surface:#172536; --pale:#1F3144; --paleg:#1E3024; --line:#2F4559; --fg:#E8F0F8; --fg2:#A9BBD0; --navy:#E8F0F8;
+  --blue:#7FB2E8; --green:#7CC457; --band:#08192D; --band-fg:#E8F0F8; --accent:#7FB2E8; --focus:#7FB2E8; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0F1A28; --surface:#172536; --pale:#1F3144; --paleg:#1E3024; --line:#2F4559; --fg:#E8F0F8; --fg2:#A9BBD0; --navy:#E8F0F8;
+  --blue:#7FB2E8; --green:#7CC457; --band:#08192D; --band-fg:#E8F0F8; --accent:#7FB2E8; --focus:#7FB2E8; color-scheme:dark }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.5;margin:0}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.15;color:var(--navy)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(1.4rem,3vw,1.9rem)}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+.lede{font-size:1.15rem;color:var(--fg2);max-width:62ch}
+.measure{max-width:68ch}
+.muted{color:var(--fg2)}
+header{background:var(--band);color:var(--band-fg);position:sticky;top:0;z-index:9;border-bottom:4px solid var(--green)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:1.05rem;color:var(--band-fg);text-decoration:none}
+.brand small{display:block;font-family:var(--body);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+nav{display:flex;gap:.25rem;flex-wrap:wrap}
+nav a{color:var(--band-fg);text-decoration:none;font-weight:600;font-size:.92rem;padding:.4rem .7rem;border-radius:4px;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;background:rgba(255,255,255,.08)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+main{padding-block:2.5rem 4rem;display:grid;gap:3rem;overflow-x:clip}
+section{display:grid;gap:1rem;min-width:0;scroll-margin-top:5.5rem}
+.hero{display:grid;gap:1.1rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+.hero .byline{color:var(--fg2);font-size:.95rem}
+.hero .byline strong{color:var(--fg)}
+.notice{background:var(--paleg);border-left:4px solid var(--green);padding:.9rem 1.1rem;color:var(--fg);max-width:70ch}
+.notice.blue{background:var(--pale);border-left-color:var(--blue)}
+.grid2{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid3{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--blue);padding:1.1rem 1.2rem;display:grid;gap:.5rem;min-width:0;align-content:start}
+.card.g{border-top-color:var(--green)}
+.card.n{border-top-color:var(--navy)}
+.card p,.card li{color:var(--fg2);font-size:.98rem}
+.card .num{font-family:var(--display);font-size:1.5rem;color:var(--blue);line-height:1}
+.tile{background:var(--surface);border:1px solid var(--line);padding:1rem 1.1rem;display:grid;gap:.35rem;min-width:0}
+.tile .big{font-family:var(--display);font-size:2.2rem;color:var(--navy);line-height:1;font-variant-numeric:tabular-nums}
+.tile p{color:var(--fg2);font-size:.95rem}
+.tile small{color:var(--fg2);font-size:.8rem}
+.tile.dark{background:var(--band);border-color:var(--band)}
+.tile.dark .big,.tile.dark p,.tile.dark small{color:var(--band-fg)}
+.linkcard{display:grid;gap:.4rem;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--green);padding:1.1rem 1.2rem;text-decoration:none;color:var(--fg);min-width:0}
+.linkcard:hover{border-color:var(--blue)}
+.linkcard span{color:var(--fg2);font-size:.95rem}
+.linkcard .go{color:var(--blue);font-weight:700;font-size:.9rem}
+.quote{font-family:var(--display);font-size:1.3rem;color:var(--navy);max-width:44ch;line-height:1.3}
+.abstract{display:grid;gap:1.1rem;max-width:78ch}
+.abstract h3{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.abstract p{color:var(--fg)}
+.model{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);padding:1.2rem 1.3rem;display:grid;gap:.6rem;min-width:0}
+.model.b{border-left-color:var(--green)}
+.model .tag{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fg2)}
+.model ul{margin:0;padding-left:1.2rem;display:grid;gap:.35rem;color:var(--fg)}
+.model .result{background:var(--pale);padding:.6rem .8rem;font-size:.95rem}
+.steps{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.steps .card{gap:.4rem}
+.steps .card .num{font-size:1.9rem}
+.steps .card h3{font-size:1.05rem}
+.dl{display:grid;gap:.5rem;grid-template-columns:1fr auto;align-items:center;background:var(--surface);border:1px solid var(--line);padding:1rem 1.1rem}
+.dl h3{font-size:1.05rem}
+.dl p{color:var(--fg2);font-size:.95rem}
+.dl .meta{font-size:.82rem;color:var(--fg2);letter-spacing:.04em}
+@media (max-width:560px){.dl{grid-template-columns:1fr}}
+.btn{font:inherit;font-weight:600;font-size:.92rem;padding:.5rem .9rem;border-radius:4px;border:1px solid var(--blue);background:var(--blue);color:#fff;text-decoration:none;display:inline-block;white-space:nowrap}
+.btn:hover{filter:brightness(.92)}
+.btn.ghost{background:var(--surface);color:var(--blue)}
+ol.src{padding-left:1.3rem;margin:0;display:grid;gap:.7rem;max-width:78ch}
+ol.src li span{color:var(--fg2)}
+.survey ol{margin:0;padding-left:1.3rem;display:grid;gap:.6rem;max-width:70ch}
+.survey li span{display:block;color:var(--fg2);font-size:.92rem}
+.qr{display:grid;gap:1rem;grid-template-columns:auto 1fr;align-items:center;background:var(--surface);border:1px solid var(--line);padding:1rem 1.1rem;max-width:640px}
+.qr img{width:140px;height:140px;background:#fff;padding:6px;border:1px solid var(--line)}
+.qr p{color:var(--fg2);font-size:.95rem}
+@media (max-width:480px){.qr{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding-block:1.5rem 2.5rem;color:var(--fg2);font-size:.9rem}
+footer .wrap{display:grid;gap:.4rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><small>ACGME 2027 Annual Educational Conference · Poster</small>From Reactive to Ready</a>
+    <nav aria-label="Page">
+      <a href="#abstract">Abstract</a>
+      <a href="#models">Two models</a>
+      <a href="#adapt">Adapt it</a>
+      <a href="#files">Templates</a>
+      <a href="#references">References</a>
+      <a href="../">Mock visit toolkit</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <div class="hero">
+    <p class="eyebrow">Poster companion</p>
+    <h1>From Reactive to Ready: Complementary Institutional Models for ACGME Site Visit Preparedness</h1>
+    <p class="lede">Two sponsoring institutions built year-round site visit readiness in different ways and both reached high completion. This page holds the abstract, the two models side by side, a one-page worksheet, and de-identified templates you can adapt.</p>
+    <p class="byline"><strong>Barbara Gohre</strong>, BSHA, C-RGME, C-TAGME (first author and point of contact) &nbsp;|&nbsp; <strong>Kelly Conlon</strong>, MS, C-TAGME &nbsp;|&nbsp; <strong>Sherry Gibson</strong>, BA, C-TAGME</p>
+    <p class="notice">Everything here is de-identified. The two sponsoring institutions appear as Institution A and Institution B, and the templates carry no institution, program, system, or staff names. Mock site visits, audit checklists, and escalation channels are local practices, not ACGME requirements. Free to copy and adapt.</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">Where to start</p>
+    <div class="grid3">
+      <a class="linkcard" href="#files"><h3>Download the templates</h3><span>Annual program document audit checklist and SOP, the TPA site visit preparation checklist, the PA feedback survey, and the one-page worksheet.</span><span class="go">Open templates</span></a>
+      <a class="linkcard" href="#adapt"><h3>Adapt the model</h3><span>Three steps that transfer between institutions, with a printable worksheet to put dates and owners on each.</span><span class="go">Open the steps</span></a>
+      <a class="linkcard" href="../"><h3>Build a mock site visit</h3><span>The companion toolkit: fourteen fillable planning tools and a ten-sheet workbook for mock visits at the program and institutional level.</span><span class="go">Open the toolkit</span></a>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Key finding</p>
+    <div class="grid3">
+      <div class="tile dark"><p class="big">96.3%</p><p>completion of the audit checklist in its first institution-wide cycle at Institution A</p></div>
+      <div class="tile dark"><p class="big">100%</p><p>completion, on-time completion, and compliance of the mandatory TPA checklist at Institution B, completed for every site visit</p></div>
+      <div class="tile dark"><p class="big">12 of 16</p><p>program administrators responded to the checklist survey (75%); all found it extremely useful for identifying documentation gaps</p></div>
+    </div>
+    <p class="quote">Readiness is an institutional function, not a pre-visit event.</p>
+  </section>
+
+  <section id="abstract">
+    <p class="eyebrow">Abstract</p>
+    <h2>As submitted, with institutions de-identified</h2>
+    <div class="abstract">
+      <div><h3>Background</h3><p>Sponsoring institutions have historically prepared for ACGME site visits reactively, packing most of the work into the weeks before a scheduled visit. That leaves programs open to documentation gaps, uneven data collection, and underprepared faculty and trainees. The risk grows when concerns about a program go unspoken until the visit is close. Institutions differ in maturity and resources, so no one model fits all. Approaches that share the principle of ongoing readiness can be adapted locally.</p></div>
+      <div><h3>Objectives</h3><p>To compare two institution-level approaches to year-round ACGME site visit preparedness, developed independently at two sponsoring institutions, and to share them as models others can adapt. The first institution combines mock site visits, a newly launched audit checklist, and a structured escalation channel. The second uses a long-running documentation audit checklist for program administrators.</p></div>
+      <div><h3>Methods</h3><p>At the first institution, GME leadership piloted mock visits that follow the ACGME site visit format. Five of 26+ programs completed one in the past year. A companion audit checklist, built on CPR- and IR-referenced sections with a step to personalize it by specialty, finished its first institution-wide cycle across 26+ programs. Programs, faculty, trainees, and program administrators can raise concerns at any time through submission links on the residency management system and internal GME website. A designated physician leader reviews each concern and closes the loop. The second institution has used a mandatory Training Program Administrator site visit preparation checklist for more than three years. It lists more than 40 items in three sections: ADS entries and uploads, documents sent to the site visitor, and additional preparation such as file audits, CCC and PEC records, and resident and faculty prep meetings. Each item carries its ACGME due date, an internal due date, and a named owner.</p></div>
+      <div><h3>Results</h3><p>At the first institution, mock site visit participants rated the experience as excellent and said the mock questions closely matched those later asked during actual ACGME site visits. The companion audit checklist reached 96.3% completion in its first institution-wide cycle. A survey sent to the 16 program administrators using the checklist drew 12 responses, a 75% response rate. Every respondent rated it good or excellent (75% excellent) and found it extremely useful for identifying documentation gaps; 75% found the instructions very clear. During a subsequent ACGME visit, site visitors gave positive feedback on the institution's preparedness, and three programs showed substantial compliance. At the second institution, the mandatory checklist stands at 100% completion, 100% on-time completion, and 100% compliance, meaning it was completed for every site visit.</p></div>
+      <div><h3>Significance</h3><p>One institution built year-round readiness around mock visits and a new audit checklist; the other relies on a long-standing documentation checklist. Side by side, they suggest this kind of readiness is workable at sponsoring institutions that differ in size, structure, and program administrator staffing maturity. Adding a defined escalation channel to either model lets GME intervene before issues affect accreditation status. Other institutions can adopt whichever practices fit their context instead of one prescribed model.</p></div>
+    </div>
+  </section>
+
+  <section id="models">
+    <p class="eyebrow">The two models at a glance</p>
+    <h2>Same principle, different anchors</h2>
+    <div class="grid2">
+      <div class="model">
+        <p class="tag">Institution A · first institution-wide cycle</p>
+        <h3>Mock site visits, a new audit checklist, and an escalation channel</h3>
+        <ul>
+          <li><strong>Anchor:</strong> Common Program Requirement and Institutional Requirement sections, with a step to add specialty-specific items.</li>
+          <li><strong>Mock visits:</strong> follow the ACGME site visit format and question sets; 5 of 26+ programs completed one in the past year.</li>
+          <li><strong>Checklist:</strong> 60 base rows in ten sections, plus shaded rows for specialty requirements; completed by the Program Administrator, reviewed with the Program Director, returned to the GME office.</li>
+          <li><strong>Escalation channel:</strong> submission links on the residency management system and internal GME website; a designated physician leader reviews each concern and closes the loop.</li>
+        </ul>
+        <p class="result"><strong>Result:</strong> 96.3% checklist completion; 12 of 16 program administrators surveyed, all rating it good or excellent and extremely useful; positive site visitor feedback on preparedness at a subsequent ACGME visit.</p>
+      </div>
+      <div class="model b">
+        <p class="tag">Institution B · more than three years in use</p>
+        <h3>A mandatory TPA site visit preparation checklist</h3>
+        <ul>
+          <li><strong>Anchor:</strong> every item carries its ACGME due date, an internal due date, and the individual responsible.</li>
+          <li><strong>Scope:</strong> more than 40 items in three sections: ADS entries and uploads; documents submitted electronically to the site visitor; additional documents and preparation (file completeness checks, PLA date reviews, CCC and PEC records, resident and faculty prep meetings).</li>
+          <li><strong>Ownership:</strong> the Training Program Administrator completes it for every program; mandatory across the region.</li>
+          <li><strong>Why it works:</strong> accountability is explicit and nothing depends on a last-minute scramble.</li>
+        </ul>
+        <p class="result"><strong>Result:</strong> 100% completion, 100% on-time completion, and 100% compliance, meaning it was completed for every site visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="adapt">
+    <p class="eyebrow">Adapting the model</p>
+    <h2>Three steps that transfer</h2>
+    <div class="steps">
+      <div class="card"><p class="num">1</p><h3>Anchor a checklist to something fixed</h3><p>Institution A ties items to CPR and IR sections; Institution B ties each item to an ACGME due date, an internal due date, and a named owner. Either gives program administrators a standing reference instead of a pre-visit scramble.</p></div>
+      <div class="card g"><p class="num">2</p><h3>Rehearse the visit</h3><p>Mock site visits expose gaps while there is still time to fix them and give faculty and trainees practice answering site visitor questions. The <a href="../">toolkit</a> walks through building one.</p></div>
+      <div class="card n"><p class="num">3</p><h3>Open a standing escalation channel</h3><p>A submission link reviewed by a designated physician leader, with loop closure, surfaces concerns months before a visit rather than during one.</p></div>
+    </div>
+    <div class="dl">
+      <div><h3>Adapt This worksheet</h3><p>One printable page: the three steps with prompts for your anchor, owners, first program, question bank source, review turnaround, and loop closure, plus a 30-day commitment.</p><p class="meta">PDF · Letter · 1 page</p></div>
+      <a class="btn" href="files/Adapt_This_Worksheet.pdf" download>Download</a>
+    </div>
+  </section>
+
+  <section id="files">
+    <p class="eyebrow">Templates</p>
+    <h2>De-identified and ready to adapt</h2>
+    <p class="notice blue">Requirement references in the audit checklist were verified against the ACGME Institutional Requirements (interim revision approved September 3, 2025), the Common Program Requirements at the February 9, 2026 revision, and the Institutional Requirements FAQ updated December 2025. Specialty-specific Program Requirements are not included; the SOP explains how to add them. Re-verify references before each cycle.</p>
+    <div class="dl">
+      <div><h3>Annual Program Document Audit Checklist</h3><p>Sixty base rows across ten sections (program leadership, trainee files, curriculum, evaluation, committees, policies, sites and agreements, ADS, specialty requirements, suspended requirements), each with its CPR or IR reference, a status dropdown, date checked, and notes. Shaded rows for your own items.</p><p class="meta">Excel · Read Me and Checklist tabs</p></div>
+      <a class="btn" href="files/Annual_Program_Document_Audit_Checklist_TEMPLATE.xlsx" download>Download</a>
+    </div>
+    <div class="dl">
+      <div><h3>Annual Program Document Audit SOP</h3><p>How to complete the checklist and personalize it by specialty: roles, a seven-week timeline, status definitions, where to look in your specialty requirements, ground rules, and escalation thresholds. Marked as a draft for local approval.</p><p class="meta">Word · 12 sections</p></div>
+      <a class="btn" href="files/Annual_Program_Document_Audit_SOP_TEMPLATE.docx" download>Download</a>
+    </div>
+    <div class="dl">
+      <div><h3>TPA Site Visit Preparation Checklist</h3><p>Forty-four items in three sections, each with columns for ACGME due date, internal due date, individual responsible, status, and notes. Rebuilt from the long-running template as an editable workbook.</p><p class="meta">Excel · Read Me and Checklist tabs</p></div>
+      <a class="btn" href="files/TPA_Site_Visit_Preparation_Checklist_TEMPLATE.xlsx" download>Download</a>
+    </div>
+    <div class="dl">
+      <div><h3>Program Administrator Feedback Survey</h3><p>The five questions sent after the first checklist cycle, with answer options and a note on how to report results. Build it in Forms, Google Forms, or SurveyMonkey.</p><p class="meta">Word · 1 page</p></div>
+      <a class="btn" href="files/PA_Checklist_Feedback_Survey_TEMPLATE.docx" download>Download</a>
+    </div>
+    <div class="dl">
+      <div><h3>The poster</h3><p>The full 36 by 24 inch poster with institutions de-identified.</p><p class="meta">PDF · 36 × 24 in</p></div>
+      <a class="btn ghost" href="files/From_Reactive_to_Ready_Poster.pdf" download>Download</a>
+    </div>
+  </section>
+
+  <section class="survey">
+    <p class="eyebrow">The survey questions</p>
+    <h2>What program administrators were asked</h2>
+    <ol>
+      <li>Overall, how would you rate your experience using the Annual Program Document Audit checklist? <span>Excellent · Good · Fair · Poor</span></li>
+      <li>How clear were the instructions in the SOP for completing and personalizing the checklist for your program? <span>Very clear · Somewhat clear · Somewhat unclear · Very unclear</span></li>
+      <li>Approximately how much time did it take to complete the checklist, including gathering evidence? <span>Less than 2 hours · 2 to 5 hours · 5 to 10 hours · More than 10 hours</span></li>
+      <li>How useful was the checklist in helping you identify documentation gaps before a site visit or citation response? <span>Extremely useful · Very useful · Somewhat useful · Not useful</span></li>
+      <li>What would make the checklist or the process easier to complete? <span>Open text</span></li>
+    </ol>
+  </section>
+
+  <section id="references">
+    <p class="eyebrow">References</p>
+    <h2>Sources cited on the poster</h2>
+    <ol class="src">
+      <li>Pfeiffer L, VanSlembrouck S, Stanley TE, Baker-Genaw K. Just checking in: an innovative approach for maintaining program compliance and site visit readiness. <span>J Grad Med Educ. 2026;18(2):207-208.</span> <a href="https://doi.org/10.4300/JGME-D-25-00872.1">doi:10.4300/JGME-D-25-00872.1</a></li>
+      <li>Caniano DA, Martinez SA, Nace C, Hogan SO. Reasons for data-prompted site visits: field staff findings and review committee decisions. <span>J Grad Med Educ. 2021;13(3):447-454.</span> <a href="https://doi.org/10.4300/JGME-D-21-00435.1">doi:10.4300/JGME-D-21-00435.1</a></li>
+      <li>Shah H, Naffouje SA, Ejaz A. Providing graduate medical education orientation to program coordinators: a national survey and analysis. <span>J Grad Med Educ. 2019;11(5):530-534.</span> <a href="https://doi.org/10.4300/JGME-D-18-01036.1">doi:10.4300/JGME-D-18-01036.1</a></li>
+      <li>Andrada J, Teo J, Neo J, Yeo H, Leng LB. Putting time in perspective: an integrated graduate medical education institutional dashboard and report card. <span>J Grad Med Educ. 2019;11(4 Suppl):169-176.</span> <a href="https://doi.org/10.4300/JGME-D-18-00482">doi:10.4300/JGME-D-18-00482</a></li>
+      <li>Philibert I, Beernink JH, Bush BH, et al. Improvement in context: exploring aims, improvement priorities, and environmental considerations in a national sample of programs using "small data." <span>J Grad Med Educ. 2017;9(6):791-797.</span> <a href="https://doi.org/10.4300/JGME-D-17-00952.1">doi:10.4300/JGME-D-17-00952.1</a></li>
+    </ol>
+    <p class="muted measure">ACGME requirement documents referenced in the templates are available at <a href="https://www.acgme.org">acgme.org</a>.</p>
+  </section>
+
+  <section id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Questions, or want to compare notes?</h2>
+    <p class="measure">Reach the first author through <a href="https://behindgme.com">behindgme.com</a> or <a href="https://www.linkedin.com/in/barbara-gohre">LinkedIn</a>. If you adapt a template, we would like to hear what you changed and what worked.</p>
+    <div class="qr">
+      <img src="files/poster-qr.png" alt="QR code linking to this page">
+      <p>This page: <strong>behindgme.com/mock-site-visit-toolkit/poster/</strong><br>Scan or share. The QR image is also available as <a href="files/poster-qr.svg">SVG</a> for print.</p>
+    </div>
+    <p class="muted measure">With thanks to the program directors, faculty, trainees, and program administrators at both institutions who completed mock site visits, audit checklists, and the accompanying surveys.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>From Reactive to Ready: Complementary Institutional Models for ACGME Site Visit Preparedness. ACGME 2027 Annual Educational Conference. Gohre B, Conlon K, Gibson S.</p>
+    <p>Institutions and programs are de-identified throughout. Nothing on this page comes from either institution's internal data beyond the aggregate figures reported in the abstract. Local practice; not an ACGME requirement. Free to copy and adapt.</p>
+  </div>
+</footer>
+</body>
+</html>
